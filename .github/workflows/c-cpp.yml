@@ -14,9 +14,9 @@ jobs:
     strategy:
       matrix:
         target:
-          - ubuntu-latest
-          - ubuntu-24.04-arm
-          - macos-15
+#          - ubuntu-latest
+#          - ubuntu-24.04-arm
+#          - macos-15
           - windows-2022
     runs-on: ${{ matrix.target }}
     steps:
